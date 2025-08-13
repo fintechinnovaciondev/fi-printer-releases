@@ -1,2 +1,2 @@
 # fi-printer-releases
-Repositorio público para disponibilizar releases de Fi Prinnter
+Repositorio público para disponibilizar releases de Fi Printer
